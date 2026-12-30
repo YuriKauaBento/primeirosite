@@ -1,8 +1,6 @@
 @charset "UTF-8";
 
-/* *
-    !ESSA É A FORMA COMO FIZ INICIALMENTE, SEM AS MELHORIAS QUE APRENDI VENDO A SOLUÇÃO PROPOSTA PELO PROFESSOR!:
-{
+* {
     margin: 0px;
     padding: 0px;
 }
@@ -169,5 +167,5 @@ p {
     width: fit-content;
     margin: 0px auto;
 } 
-    !DAQUI EM DIANTE, AS MELHORIAS FORAM APLICADAS!    
-*/
+ 
+
